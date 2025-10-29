@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <table border="2px" width="500px" align="center">
+        <tr>
+            <td>Date</td>
+            <td >Dollar Amount</td>
+            <td>Indian rupees</td>
+        </tr>
+        <tr>
+            <td id="txt"></td>
+            <td id="txt1"></td>
+            <td id="txt2"></td>
+        </tr>
+    </table>
+        <script>
+            let obj=new Date();
+            let date=obj.toLocaleDateString();
+            let amount=prompt("Enter DollarsAmount");
+            let rupees=88.29;
+            let total=amount*rupees;
+            document.getElementById("txt") .innerHTML=date;
+           document.getElementById("txt1") .innerHTML=amount;
+           document.getElementById("txt2") .innerHTML=total;
+        </script>
+   
+    
+</body>
+</html>
